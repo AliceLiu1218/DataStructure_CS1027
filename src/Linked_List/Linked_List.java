@@ -1,5 +1,8 @@
 //I need another class for operation of Linked List
 //only one public class inside of one class file
+
+// This class cantain the basic operation of linked list, like add node, delete node
+
 package Linked_List;
 
 class LinkedList<T>{
