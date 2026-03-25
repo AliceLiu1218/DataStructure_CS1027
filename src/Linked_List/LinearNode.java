@@ -8,7 +8,7 @@
 //This is the Linear Node class, keep it simple
 package Linked_List;
 
-public class LinearNode<T> {
+public class LinearNode<T extends Comparable<T>> {
 
 	//Define a linked list
 	// Data portion + pointer portion
@@ -34,8 +34,8 @@ public class LinearNode<T> {
 	// called by LinearNode<Integer> node = new Linked_List<>(7);
 	//In constructor , I am passing in the value in the ndoe, 
 	// for example "hello" 5 etc
-	public LinearNode(T Node) {
-		dataItem = Node;
+	public LinearNode(T value) {
+		dataItem = value;
 		next = null;
 	}
 	
