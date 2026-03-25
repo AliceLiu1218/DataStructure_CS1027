@@ -1,4 +1,5 @@
 //用数组实现stack， 注意top的使用
+//Array implemented stack
 package Stack;
 
 public class ArrayStack<T> implements StackADT<T> {
@@ -11,6 +12,9 @@ public class ArrayStack<T> implements StackADT<T> {
 		stack = (T[])(new Object[DEFAULT_CAPACITY]);
 		//一定要注意这个地方的写法， 编译是编译器还不知道T 这个数据类型
 		//stack = new T[DEFAULT_CAPACITY] 这是错误的
+		
+		//stack = (T[ ]) (new Object[initialCapacity]);
+		//give a try of if I don't cast the array to T type array
 	}
 	
 	public ArrayStack(int initialCapacity) {

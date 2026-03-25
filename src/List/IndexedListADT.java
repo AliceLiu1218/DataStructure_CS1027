@@ -1,3 +1,5 @@
+//The data items are referenced by their position in the list, called their index
+
 package List;
 
 public interface IndexedListADT<T> extends ListADT<T> {

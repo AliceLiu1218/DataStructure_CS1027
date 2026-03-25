@@ -12,5 +12,5 @@ package Stack;
 public class Stack_Algorithm {
 	//reverse the position of data items in a stack
 	
-	
+	//reverse the order of stack
 }

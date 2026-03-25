@@ -1,3 +1,5 @@
+//Linked List implemented stack
+
 package Stack;
 import Linked_List.LinearNode;
 

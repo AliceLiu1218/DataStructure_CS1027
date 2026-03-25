@@ -1,3 +1,5 @@
+//The data items do not appear in a particular order
+
 package List;
 
 public interface UnorderedListADT<T> extends ListADT<T> {
