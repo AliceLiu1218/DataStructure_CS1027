@@ -8,12 +8,15 @@
 //size()
 //toString()
 
+//Interface must be public
 //In interface, constant must be declared as static final
 //embrace generic data type for the interface
 
 //用interface的好处， 实现是可以有多态
 
-//usage of stack: keep track of the most recent operation
+//usage of stack: keep track of the most recent 
+
+//a list of abstract method
 package Stack;
 
 public interface StackADT<T> {

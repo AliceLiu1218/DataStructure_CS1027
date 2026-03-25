@@ -2,7 +2,7 @@ package Iterator;
 
 import java.util.Iterator;
 
-public class ArrayIterator implements Iterator<E> {
+public class ArrayIterator implements Iterator<T> {
 	private int count;
 	private int current;
 	private T[] items;
