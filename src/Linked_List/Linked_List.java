@@ -7,7 +7,7 @@
 
 package Linked_List;
 
-class LinkedList<T>{
+class LinkedList<T extends Comparable<T>>{
 	//To perform any operation of Linked List, we need a head node,
 	//But before starting,  we will make head Node point to null.
 	//Define a head Node, make head to be an actual node:

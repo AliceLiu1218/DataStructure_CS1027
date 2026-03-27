@@ -40,6 +40,19 @@ public class LinkedStack<T> implements StackADT<T> {
 	}
 	
 	public boolean isEmpty() {
+		if (count == 0) {
+			return true;
+		}else {
+			return false;
+		}
+	}
+	
+	public int size() {
+		return count;
 		
+	}
+	
+	public String toString() {
+		return "";
 	}
 }

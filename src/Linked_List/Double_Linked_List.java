@@ -70,7 +70,7 @@ public class Double_Linked_List<T> {
 	public void removeNegatives() {
 		
 		LinearNodeDLL<T> current;
-		if ((( head.getDataItem()).compareTo(0) < 0) {
+		if ((( head.getDataItem()).compareTo(T 0)) {
 			head = head.getNext();
 			if (head != null) {
 				head.setPrev(null);

@@ -8,7 +8,7 @@
 //This is the Linear Node class, keep it simple
 package Linked_List;
 
-public class LinearNode<T extends Comparable<T>> {
+public class LinearNode<T> {
 
 	//Define a linked list
 	// Data portion + pointer portion
