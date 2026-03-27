@@ -6,6 +6,7 @@ public class CircularArrayQueue<T> implements QueueADT<T>{
 	private int count, front, rear;
 	private T[] queue;
 	
+	//constructor
 	public CircularArrayQueue() {
 		count = 0;
 		front = 0;
@@ -13,6 +14,7 @@ public class CircularArrayQueue<T> implements QueueADT<T>{
 		queue = (T[])(new Object[DEFAULT_CAPACITY]);
 	}
 	
+	//constructor
 	public CircularArrayQueue(int intialCapacity) {
 		count = 0;
 		front = 0;
@@ -20,8 +22,8 @@ public class CircularArrayQueue<T> implements QueueADT<T>{
 		queue = (T[])(new Object[intialCapacity]);
 	}
 	
-	public void enqueue() {
-		
+	public void enqueue(T dataItem) {
+		count++;
 	}
 	
 	public T dequeue() throws Exception{
@@ -32,7 +34,21 @@ public class CircularArrayQueue<T> implements QueueADT<T>{
 		return null;
 	}
 	
-	public void expandQueue() {
+	public void expandCapacity() {
 		
 	}
+	
+	public boolean isEmpty() {
+		return true;
+	}
+	
+	public int size() {
+		return 0;
+	}
+	
+	public String toString() {
+		return "";
+	}
+
+	
 }

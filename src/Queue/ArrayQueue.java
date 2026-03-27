@@ -5,37 +5,41 @@ public class ArrayQueue<T> implements QueueADT<T> {
 	private int count;
 	private T[] queue;
 	
+	//constructor
 	public ArrayQueue() {
 		count = 0;
 		queue = (T[])(new Object[DEFAULT_CAPACITY]);
 	}
-	
+	//constructor
 	public ArrayQueue(int initialCapacity) {
 		count = 0;
 		queue = (T[])(new Object[initialCapacity]);
 	}
 	
+	//methods
 	public void enqueue(T dataItem) {
 		if (count == queue.length) {
 			expandCapacity();
-		}else {
-			queue[count] = dataItem;
-			count++;
 		}
+		queue[count] = dataItem;
+		count++;
+		
 	}
 	
 	public T dequeue() throws Exception {
 		if (count == 0) {
 			throw new Exception();
-		}else {
-			T result = queue[0];
-			count--;
-			//shift the rest
-			for(int i=0; i<count; i++) {
-				queue[i] = queue[i+1];
-			}
-			return result;
 		}
+		T result = queue[0];
+		count--;
+		//shift the rest
+		for(int i=0; i<count; i++) {
+			queue[i] = queue[i+1];
+		}
+		//this line is kind of important as it empty the last element in the array
+		queue[count] = null;
+		return result;
+		
 		
 	}
 	
@@ -65,7 +69,11 @@ public class ArrayQueue<T> implements QueueADT<T> {
 	}
 	
 	public void expandCapacity() {
-		
+		T[] larger =  (T[])(new Object[queue.length * 2]);
+		for (int i = 0; i < queue.length; i++) {
+			larger[i] = queue[i];
+		}
+		queue = larger;
 	}
 	
 }

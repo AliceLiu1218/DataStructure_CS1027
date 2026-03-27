@@ -7,6 +7,7 @@ public class ArrayStack<T> implements StackADT<T> {
 	private int top;
 	private final int DEFAULT_CAPACITY = 100;
 	
+	//constructor
 	public ArrayStack() {
 		top = 0;
 		stack = (T[])(new Object[DEFAULT_CAPACITY]);
@@ -17,11 +18,13 @@ public class ArrayStack<T> implements StackADT<T> {
 		//give a try of if I don't cast the array to T type array
 	}
 	
+	//constructor
 	public ArrayStack(int initialCapacity) {
 		top = 0;
 		stack = (T[])(new Object[initialCapacity]);
 	}
 	
+	//methods
 	public void push(T dataItem) {
 		if (top == stack.length) {
 			expandCapacity();
