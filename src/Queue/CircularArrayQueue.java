@@ -1,5 +1,7 @@
 package Queue;
 //环形数组可以不用担心每次dequeue操作都要移动数字的位置
+//避免弹出后前部数组空间的浪费
+//以及每次弹出后， 都要把后面内容向前移动一次
 
 public class CircularArrayQueue<T> implements QueueADT<T>{
 	private final int DEFAULT_CAPACITY = 100;
